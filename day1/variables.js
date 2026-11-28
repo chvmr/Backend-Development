@@ -1,0 +1,10 @@
+let n="A";
+let age=20;
+let clgname="B";
+let branch="C";
+let cgpa=9.0;
+console.log(n);
+console.log(age);
+console.log(clgname);
+console.log(branch);
+console.log(cgpa);
